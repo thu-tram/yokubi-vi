@@ -4,7 +4,7 @@ Trong tiếng Nhật, câu hỏi được tạo ra bằng ngữ điệu, và đ�
 
 Bài này sẽ nói về câu hỏi yes/no (có/không) với か. Các câu hỏi dạng “wh-” (ai, cái gì, ở đâu, v.v.) và câu hỏi với の sẽ được học sau.
 
-Khi đọc văn bản viết, vì không có ngữ điệu, người viết thường dùng dấu hỏi ？ giống như trong Tiếng Việt để thể hiện đây là câu hỏi. Tuy nhiên, bạn cần biết rằng dấu hỏi không bắt buộc. Câu hỏi có thể chỉ kết thúc bằng か (hoặc thậm chí là の) và dấu chấm 。. Tiếng Nhật không có quy tắc dấu câu cứng nhắc như Tiếng Việt.
+Khi đọc văn bản viết, vì không có ngữ điệu, người viết thường dùng dấu hỏi ？ giống như trong tiếng Việt để thể hiện đây là câu hỏi. Tuy nhiên, bạn cần biết rằng dấu hỏi không bắt buộc. Câu hỏi có thể chỉ kết thúc bằng か (hoặc thậm chí là の) và dấu chấm 。. Quy tắc dấu câu của tiếng Nhật không giống tiếng Việt.
 
 <pre>
 暑い？

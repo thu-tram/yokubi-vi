@@ -35,11 +35,11 @@ Nếu vậy thì dù tìm bao nhiêu đi nữa cũng không thể tìm ra cô �
 
 Vì わけ là một cách nói khá mạnh, nên thường được kết hợp với という thành というわけ để làm mềm sắc thái.
 
-はず diễn tả rằng người nói mong đợi một điều gì đó là đúng hoặc sẽ trở thành sự thật. Gần với “should” trong Tiếng Việt, nhưng không hoàn toàn giống. はず ngụ ý rằng sự kỳ vọng này dựa trên suy luận, chứ không phải đoán mò.
+はず diễn tả rằng người nói mong đợi một điều gì đó là đúng hoặc sẽ trở thành sự thật. Gần với “chắc hẳn”, “lẽ ra” trong tiếng Việt, nhưng không hoàn toàn giống. はず ngụ ý rằng sự kỳ vọng này dựa trên suy luận, chứ không phải đoán mò.
 
 <pre>
 こんな<b>はず</b>じゃなかった、こんな<b>はず</b>じゃなかった
-Lẽ ra <b>không nên</b> như thế này, lẽ ra <b>không nên</b> như thế này.
+<b>Lẽ ra</b> đâu có như thế này, <b>lẽ ra</b> đâu có như thế này.
 
 さっきまで自分の部屋にいた<b>はず</b>なのに。
 Nhưng lẽ ra cô ấy <b>phải</b> ở trong phòng mình cho đến lúc nãy...

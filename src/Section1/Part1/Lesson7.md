@@ -8,14 +8,14 @@ Các ví dụ dưới đây chỉ để minh họa. Bạn không cần ghi nhớ
 
 Ichidan: Bỏ る, thêm ない
 
-| Plain | Negative |
+| Dạng thường | Phủ định |
 |-------|----------|
 |見る   | 見ない   | 
 |食べる | 食べない |
 
 Godan: Đổi "u" thành "a", rồi thêm ない
 
-| Plain | Negative |
+| Dạng thường | Phủ định |
 |-------|----------|
 |殺**す** | 殺**さ**ない| 
 |切**る** | 切**ら**ない| 

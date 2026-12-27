@@ -45,11 +45,11 @@ Chắc hẳn bạn <b>ít nhất</b> đã từng nghe qua cái tên đó.
 <b>Từ</b> những chuyện nhỏ <b>đến</b> những chuyện lớn.
 </pre>
 
-までに thay đổi nghĩa của まで thành “trước thời điểm” hay “chậm nhất là.”
+までに thay đổi nghĩa của まで thành “chậm nhất là” (như trong “chậm nhất là thứ Sáu tuần sau phải làm xong”).
 
 <pre>
 明後日<b>までに</b>は終わらせます。
-Tôi sẽ hoàn thành nó <b>trước</b> ngày kia.
+<b>Chậm nhất là</b> ngày kia tôi sẽ hoàn thành nó.
 </pre>
 
 ほど về cơ bản dùng để so sánh, tương đương “như / bằng.” Ý nghĩa gốc của nó là “đến mức độ.”
@@ -66,7 +66,7 @@ Trong câu khẳng định, khi ほど gắn với một “lượng,” nó man
 <b>Khoảng</b> một nửa bên trong vẫn còn.
 </pre>
 
-すぎる là một động từ mang nghĩa “vượt quá” hoặc “quá mức.” Khi dùng như trợ động từ, nó có nghĩa “quá nhiều” hoặc diễn tả sự làm quá mức. Nó gắn vào dạng gốc ます.
+すぎる là một động từ mang nghĩa “vượt quá” hoặc “quá mức.” Khi dùng như trợ động từ, nó có nghĩa “quá nhiều” hoặc diễn tả sự làm quá mức. Nó gắn vào thân ます.
 
 <pre>
 美味しいものを食べ<b>すぎた</b>。

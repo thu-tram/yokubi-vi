@@ -61,7 +61,7 @@ Chưa đâu! / Chưa xong đâu!
 Ghi chú văn hoá: Khi ai đó khen tiếng Nhật của bạn giỏi, bạn thường trả lời まだまだ (ý là mình vẫn còn kém, còn phải học nhiều).
 </div>
 
-Trong câu hỏi khẳng định, "yet" (chưa?) trong Tiếng Việt thường được diễn đạt bằng もう, vì もう nhấn mạnh sự thay đổi trạng thái.
+Trong câu hỏi khẳng định, ý "đã ... chưa?" trong tiếng Việt được diễn đạt bằng もう, vì もう nhấn mạnh sự thay đổi trạng thái.
 
 <pre>
 <b>もう</b>書きましたか？
@@ -78,7 +78,7 @@ Bạn buồn ngủ rồi à?
 Anh ấy lại đến.
 
 <b>また</b>来ないな
-Có vẻ như anh ấy sẽ không đến nữa.
+Có vẻ như anh ấy lại không đến rồi.
 </pre>
 
 <div class="warning">

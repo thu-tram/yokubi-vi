@@ -20,7 +20,7 @@ Gia vị chỉ có muối và tiêu.
 </pre>
 
 ばかり là một từ "chỉ" khác. Nó cũng có thể đọc là ばっか hoặc ばっかり.  
-Xばかり nhấn mạnh rằng mọi thứ đều thuộc loại X, trong khi だけ và のみ nhấn mạnh rằng những thứ ngoài X là không đúng / không tồn tại. Có thể hiểu sự khác nhau giống như giữa "toàn là cái này" và "chỉ có cái này".
+Xばかり nhấn mạnh rằng mọi thứ đều thuộc loại X, trong khi だけ và のみ nhấn mạnh rằng những thứ ngoài X là không đúng / không tồn tại. Có thể hiểu sự khác nhau giống như giữa "toàn là cái này" và "ngoài cái này ra thì không có gì khác".
 
 <pre>
 悪いこと<b>ばかり</b>じゃないと思います。
@@ -37,7 +37,7 @@ Cấu trúc \<động từ\>てばかりいる thường dùng để thể hiệ
 Anh ta chỉ có ngủ suốt.
 </pre>
 
-ばかり cũng có thể đi với mốc thời gian để diễn đạt rằng một việc vừa mới xảy ra, hoặc xảy ra rất sớm.
+ばかり cũng có thể dùng trong những câu nói về thời gian để diễn đạt rằng một việc vừa mới xảy ra, hoặc xảy ra rất sớm.
 
 <pre>
 戦いはまだ始まった<b>ばかり</b>だ。

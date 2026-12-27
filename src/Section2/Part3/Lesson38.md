@@ -5,7 +5,7 @@ Bài học này tập trung vào cách nói rằng một việc xảy ra **trong
 
 ながら diễn đạt hai hành động xảy ra đồng thời cùng lúc. Chủ ngữ của hai hành động **phải** là cùng một người/vật. Ví dụ: “Tôi vừa xem TV vừa ăn khoai tây chiên” là được, nhưng “Tôi xem TV trong khi em trai tôi chơi game” thì không dùng ながら. ながら được gắn vào dạng thân ます của động từ.
 
-ながら có cấu trúc AながらB, trong đó hành động B là hành động “chính”, còn hành động A là hành động “phụ” được thực hiện đồng thời. Trong Tiếng Việt (và tiếng Việt), sắc thái này không dễ nhận ra, nên hãy xem hai ví dụ sau:
+ながら có cấu trúc AながらB, trong đó hành động B là hành động “chính”, còn hành động A là hành động “phụ” được thực hiện đồng thời. Trong tiếng Việt, sắc thái này không dễ nhận ra, nên hãy xem hai ví dụ sau:
 
 <pre>
 画面を見<b>ながら</b>勉強しよう
@@ -35,7 +35,7 @@ Tuy nhiên, khác với ている, つつある không dùng với các động 
 
 <pre>
 男はもう死に<b>つつある</b>。
-Người đàn ông đó đã <b>đang hấp hối</b>.
+Người đàn ông đó <b>đang hấp hối</b>.
 
 男はもう、死ん<b>でいる</b>。
 Người đàn ông đó đã <b>chết rồi</b>.
@@ -43,7 +43,7 @@ Người đàn ông đó đã <b>chết rồi</b>.
 
 間 / あいだ(に) và うちに là hai cách khác để nói rằng một việc xảy ra trong khi việc khác đang diễn ra, nhưng phạm vi sử dụng rộng hơn so với ながら và つつ.
 
-間 / あいだ diễn tả hai sự kiện bao trùm **toàn bộ cùng một khoảng thời gian**. 間 về mặt ngữ pháp hoạt động như một danh từ.
+間 / あいだ diễn tả hai sự kiện bao trùm **toàn bộ cùng một khoảng thời gian**. Điều này giới hạn những kiểu mệnh đề có thể đi cùng nó. 間 về mặt ngữ pháp hoạt động như một danh từ.
 
 <pre>
 二人がお風呂に入っている<b>間</b>、僕は色々考えた。

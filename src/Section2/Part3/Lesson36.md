@@ -4,9 +4,9 @@ Trong tiếng Nhật, danh sách các vật hay khái niệm được tạo ra b
 
 Danh sách đầy đủ là danh sách nêu rõ tất cả các phần tử mà nó bao gồm. Danh sách không đầy đủ thì chỉ đưa ra một vài ví dụ hoặc mô tả tính chất chung của các phần tử, và để lại sự mơ hồ cho những thứ khác.
 
-“I went to the mall with Paul and Frank” là một danh sách đầy đủ, trong khi “I went to the mall with Paul, Frank, and the rest of the crew” là danh sách không đầy đủ.
+“Tôi đi trung tâm thương mại với Paul và Frank” là một danh sách đầy đủ, trong khi “Tôi đi trung tâm thương mại với Paul, Frank và những người khác trong nhóm” là danh sách không đầy đủ.
 
-Tùy theo loại danh sách, phần tử cuối cùng thường sẽ bỏ trợ từ liệt kê và thay bằng trợ từ chức năng áp dụng cho toàn bộ danh sách.
+Tùy theo loại danh sách, phần tử cuối cùng thường sẽ bỏ trợ từ liệt kê và thay bằng trợ từ chỉ cách áp dụng cho toàn bộ danh sách.
 
 や tạo ra một danh sách **không đầy đủ**, đưa ra vài ví dụ đại diện cho một nhóm có đặc điểm chung.
 

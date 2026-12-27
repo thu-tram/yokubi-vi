@@ -42,12 +42,12 @@ Một cái tên có vẻ là của người Nhật.
 
 <pre>
 今、僕の名前、女<b>っぽい</b>って思ったでしょ？
-Bạn vừa nghĩ tên tôi nghe giống con gái<b>-ish</b>, đúng không?
+Bạn vừa nghĩ tên tôi nghe <b>như tên</b> con gái, đúng không?
 </pre>
 
 Có hai cách dùng khác nhau của hậu tố そう.
 
-Cách thứ nhất gắn vào masu-stem của động từ hoặc tính từ, mang nghĩa “trông có vẻ…”. Dùng để diễn tả ấn tượng chủ quan, thường dựa trên bề ngoài. Khi gắn vào, そう biến cụm đó thành tính từ な.
+Cách thứ nhất gắn vào thân ます của động từ hoặc tính từ, mang nghĩa “trông có vẻ…”. Dùng để diễn tả ấn tượng chủ quan, thường dựa trên bề ngoài. Khi gắn vào, そう biến cụm đó thành tính từ な.
 
 <pre>
 おいし<b>そう</b>なスープです。

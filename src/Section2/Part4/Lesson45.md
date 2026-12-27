@@ -6,7 +6,7 @@ Trong [Bài 36](../Part3/Lesson36.md) chúng ta đã thấy rằng có thể t�
 
 Dạng たり của động từ được tạo đơn giản bằng cách lấy dạng quá khứ rồi thêm り:
 
-| Dictionary | Past   | たり form |
+| Từ điển    | Quá khứ | Dạng たり |
 |------------|--------|-----------|
 | 食べる     | 食べた | 食べたり  |
 | 飲む       | 飲んだ | 飲んだり  |

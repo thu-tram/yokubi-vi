@@ -41,7 +41,7 @@ Một mẫu khác là \<động từ\>たことがある, nghĩa đen là “vi�
 Tôi <b>đã từng</b> nghe chuyện đó ở đâu đó rồi.
 </pre>
 
-Riêng こと rất hay được dùng để danh hóa động từ. Trong Tiếng Việt cũng có hiện tượng tương tự với dạng “-ing”: “To play soccer” là một hành động, còn “the act of play**ing** soccer” là một “thứ” trừu tượng.
+Riêng こと rất hay được dùng để danh hóa động từ. Trong tiếng Việt cũng có hiện tượng tương tự với từ “việc”: “chơi bóng đá” là một hành động, còn “**việc** chơi bóng đá” là một “thứ” trừu tượng.
 
 Trong tiếng Nhật, ta cũng có thể dùng の để đạt hiệu quả tương tự. Có một số trường hợp こと và の không thể thay thế cho nhau, nhưng phần lớn khi danh hóa hành động thì cách dùng của chúng khá giống nhau.
 

@@ -6,13 +6,13 @@ Khái niệm thân đặc biệt quan trọng với động từ godan, vì nhó
 
 Trong khoảng 90% trường hợp, bạn chỉ cần quan tâm đến ba thân chính. Ví dụ:
 
-| Plain form | "a" form | "i" form |
+| Dạng thường | Dạng “a” | Dạng “i” |
 |------------|----------|----------|
 | 殺す       | 殺さ     | 殺し     |
 | 死ぬ       | 死な     | 死に/死ん|
 | 書く       | 書か     | 書き/書い|
 
-Lưu ý: “a form” và “i form” không phải là thuật ngữ chính thức, chỉ là cách gọi tạm để chỉ nguyên âm mà thân kết thúc. Hiện tại bạn chưa cần biết tên học thuật của các dạng này.
+Lưu ý: “dạng a” và “dạng i” không phải là thuật ngữ chính thức, chỉ là cách gọi tạm để chỉ nguyên âm mà thân kết thúc. Hiện tại bạn chưa cần biết tên học thuật của các dạng này.
 
 Ví dụ cách dùng các thân:
 
@@ -56,7 +56,7 @@ Người Nhật không phải suy nghĩ theo từng bước quy tắc này mỗi
 
 Dạng quá khứ của động từ ichidan thì rất đơn giản: chỉ cần thay る bằng た.
 
-| Non-past | Past        |
+| Không quá khứ | Quá khứ |
 |----------|-------------|
 |見**る**  | 見**た**    |
 |食べ**る** | 食べ**た** |

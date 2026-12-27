@@ -1,6 +1,6 @@
 # Trạng từ
 
-Trạng từ là những từ dùng để bổ nghĩa cho động từ, tính từ, và thậm chí cả những trạng từ khác. Chúng cung cấp thêm thông tin, chẳng hạn như cách thức một hành động được thực hiện. Trong Tiếng Việt, từ "liberally" trong câu "Please add sugar liberally" là một trạng từ.
+Trạng từ là những từ dùng để bổ nghĩa cho động từ, tính từ, và thậm chí cả những trạng từ khác. Chúng cung cấp thêm thông tin, chẳng hạn như cách thức một hành động được thực hiện. Trong tiếng Việt, từ "thoải mái" trong câu "Cứ cho đường thoải mái" là một trạng từ.
 
 Tiếng Nhật có những "trạng từ thực sự" (副詞), có thể dùng trực tiếp mà không cần trợ từ hay dấu hiệu đặc biệt nào, và có thể đặt ở (gần như) bất kỳ vị trí nào trong câu.
 
@@ -9,12 +9,12 @@ Tiếng Nhật có những "trạng từ thực sự" (副詞), có thể dùng 
 Tôi <b>thật sự</b> không hiểu gì cả
 
 <b>全然</b>ダメだった
-Hoàn toàn <b>không được</b> / Không có tác dụng gì
+<b>Hoàn toàn</b> không được / <b>Hoàn toàn</b> vô ích
 </pre>
 
-Hai ví dụ trên sử dụng "trạng từ thực sự". Nếu ta đổi câu đầu thành 意味が<b>まったく</b>わからない thì ý nghĩa vẫn không thay đổi. Những từ này đôi khi trông giống danh từ, nhưng điểm khác biệt quan trọng là chúng không đi kèm trợ từ. Đôi khi chúng cũng có thể hoạt động như danh từ. Những từ đặc biệt như từ chỉ số lượng (counter) cũng được xem là trạng từ. Chúng ta sẽ học về counter ở bài sau.
+Hai ví dụ trên sử dụng "trạng từ thực sự". Nếu ta đổi câu đầu thành 意味が<b>まったく</b>わからない thì ý nghĩa vẫn không thay đổi. Những từ này đôi khi trông giống danh từ, nhưng điểm khác biệt quan trọng là chúng không đi kèm trợ từ. Đôi khi chúng cũng có thể hoạt động như danh từ. Những từ đặc biệt như từ đếm (counter) cũng được xem là trạng từ. Chúng ta sẽ học về từ đếm ở một bài sau.
 
-Ngoài các "trạng từ thực sự", còn có những loại trạng từ khác được tạo ra bằng cách dùng liên kết đặc biệt hoặc trợ từ.
+Ngoài các "trạng từ thực sự", còn có những loại trạng từ khác được tạo ra bằng cách chia đặc biệt hoặc dùng trợ từ.
 
 Trạng từ と là những từ gắn と để trở thành trạng từ.
 
