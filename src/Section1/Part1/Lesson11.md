@@ -23,7 +23,7 @@ Trong khi đó, 私が助けてもらう lại có nghĩa là “tôi được g
 
 Mẫu **XてY** không chỉ đơn giản là gắn động từ Y vào sau X, mà có thể tạo ra cả một cụm động từ mới với ngữ pháp và ý nghĩa khác.
 
-Cách dùng て như một trợ động từ này rất quan trọng, và là một trong những điểm cốt lõi tạo nên những cấu trúc rất “chất Nhật”, thường khó dịch chính xác sang Tiếng Việt.
+Cách dùng て như một trợ động từ này rất quan trọng, và là một trong những điểm cốt lõi tạo nên những cấu trúc rất “chất Nhật”, thường khó dịch chính xác sang tiếng Việt.
 
 Ngoài てあげる và てもらう, còn có một động từ thứ ba là てくれる, hoàn thiện “vòng tròn” cho / nhận:
 
@@ -57,7 +57,7 @@ Bố đã dạy (tôi).
 
 Những phần trong ngoặc thường được lược bỏ, vì chỉ cần dùng てくれる hay てもらう là người Nhật đã có thể ngầm hiểu “hướng” của hành động (hướng về phía ai).  
 
-Trong Tiếng Việt, ta nói “He taught **me**”, còn trong tiếng Nhật có thể chỉ cần nói “彼が教えてくれた”. Phần “me” đã được bao hàm trong てくれる.
+Trong tiếng Việt, ta nói “Anh ấy đã dạy **tôi**”, còn trong tiếng Nhật có thể chỉ cần nói “彼が教えてくれた”. Phần “tôi” đã được bao hàm trong てくれる.
 
 Sau này, chúng ta sẽ còn gặp những cách dùng trợ động từ て khác để thể hiện hướng chuyển động, như ていく và てくる.
 

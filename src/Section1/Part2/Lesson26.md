@@ -2,7 +2,7 @@
 
 Trong bài này, chúng ta sẽ học ba cách để diễn đạt mong muốn hoặc ý định trong tiếng Nhật.
 
-Thể ý chí (volitional form) おう／よう dùng để nói rằng bạn muốn làm hoặc sẽ làm điều gì đó, hoặc để rủ rê người khác kiểu như “hãy cùng X nào”. Nó cũng được dùng trong các cấu trúc phức để nói về hành động mang tính chủ động.  
+Thể ý chí (volitional form) おう／よう dùng để nói rằng bạn muốn làm hoặc sẽ làm điều gì đó, hoặc để rủ rê người khác kiểu như “hãy cùng X nào”. Nó cũng được dùng trong các cấu trúc phức để nói về hành động có chủ ý.  
 Với động từ godan, thể ý chí là -ou.  
 Với động từ ichidan, thể ý chí là よう.  
 Cách phát âm là “ô kéo dài”, không phải là お cộng với う.
@@ -27,10 +27,10 @@ Thể ý chí của です là でしょう, và của だ là だろう. Nhữn
 Tốt mà, phải không?
 
 犬だろうと、猫だろうと、なんでも問題ありません   
-Có lẽ là chó, có lẽ là mèo, gì cũng không thành vấn đề.
+Dù là chó hay là mèo, gì cũng không thành vấn đề.
 </pre>
 
-Cách thứ hai để diễn đạt mong muốn là たい. たい là một trợ từ mang tính chất giống tính từ い, và gắn vào động từ giống như ます.
+Cách thứ hai để diễn đạt mong muốn là たい. たい là một trợ động từ mang tính chất giống tính từ い, và gắn vào động từ giống như ます.
 
 <pre>
 死にたい

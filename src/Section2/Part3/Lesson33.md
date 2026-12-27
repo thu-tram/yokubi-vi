@@ -11,7 +11,7 @@ Những từ này được gọi là từ nghi vấn. Chúng được dùng đ�
 
 Còn rất nhiều từ để hỏi khác, và chúng đều hoạt động tương tự nhau nên chúng ta không liệt kê hết ở đây. Nếu bạn nhớ bài học về nhóm từ こそあど, thì chữ ど trong こそあど chính là đại diện cho các từ để hỏi này.
 
-Khi đặt câu hỏi, có một điều quan trọng cần nhớ là **không bao giờ** đánh dấu các từ để hỏi bằng trợ từ は. Ngoại lệ duy nhất là một số thành ngữ cố định như 何はともあれ, nhưng số lượng таких cụm này rất ít.
+Khi đặt câu hỏi, có một điều quan trọng cần nhớ là **không bao giờ** đánh dấu các từ để hỏi bằng trợ từ は. Ngoại lệ duy nhất là một số thành ngữ cố định như 何はともあれ, nhưng những cụm như vậy chỉ đếm trên đầu ngón tay.
 
 <pre>
 昨日は誰<b>が</b>来たの？

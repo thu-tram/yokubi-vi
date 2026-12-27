@@ -1,6 +1,6 @@
 # Trích dẫn với と, って, và という
 
-Có hai loại mệnh đề quan hệ cơ bản. Loại thứ nhất là mệnh đề bổ nghĩa cho danh từ, chúng ta đã học ở [Lesson 14](../../Section1/Part1/Lesson14.md). Loại thứ hai là mệnh đề được lồng vào trong câu, thường gọi là “mệnh đề trích dẫn”, giống như phần được gạch chân trong câu: “He said that <ins>the war would end soon</ins>.”
+Có hai loại mệnh đề quan hệ cơ bản. Loại thứ nhất là mệnh đề bổ nghĩa cho danh từ, chúng ta đã học ở [Lesson 14](../../Section1/Part1/Lesson14.md). Loại thứ hai là mệnh đề được lồng vào trong câu, thường gọi là “mệnh đề trích dẫn”, giống như phần được gạch chân trong câu: “Anh ấy nói rằng <ins>chiến tranh sẽ sớm kết thúc</ins>.”
 
 って và と, được gọi là trợ từ đánh dấu trích dẫn, thường dùng để đánh dấu những mệnh đề kiểu này.
 
@@ -15,16 +15,16 @@ Tôi nghe nói là có thể nhìn thấy.
 Tôi nói là tôi không sợ.
 </pre>
 
-Trong Tiếng Việt, người ta phân biệt trích dẫn trực tiếp và gián tiếp bằng dấu câu. Ví dụ:
+Trong tiếng Việt, người ta phân biệt trích dẫn trực tiếp và gián tiếp bằng dấu câu. Ví dụ:
 
 <pre>
-"I will eat the cake," he said. (trích dẫn trực tiếp)  
-He said he would eat the cake. (trích dẫn gián tiếp)
+"Tôi sẽ ăn cái bánh," anh ấy nói. (trích dẫn trực tiếp)  
+Anh ấy nói là anh ấy sẽ ăn cái bánh. (trích dẫn gián tiếp)
 </pre>
 
 Trong tiếng Nhật, ranh giới giữa trích dẫn trực tiếp và gián tiếp mờ hơn. Tuy có dấu ngoặc trích dẫn (như 「　」) để chỉ lời nói trực tiếp, nhưng không bắt buộc phải dùng. Bạn sẽ thường thấy cả hai kiểu trích dẫn xuất hiện “tự do”, chỉ được đánh dấu bằng って hoặc と.
 
-Mệnh đề nằm trong phần trích dẫn phải là một câu “hoàn chỉnh”. Vì vậy, nếu câu kết thúc bằng danh từ hoặc tính từ な, thì cần kết thúc bằng だ. Có một số ngoại lệ, nhưng trong đa số trường hợp, nếu thiếu だ thì câu sẽ nghe không tự nhiên.
+Mệnh đề nằm trong phần trích dẫn phải là một câu “hoàn chỉnh”. Vì vậy, nếu câu kết thúc bằng danh từ hoặc tính từ な, thì cần kết thúc bằng だ. Có một số ngoại lệ, nhưng trong đa số trường hợp, nếu thiếu だ thì câu sẽ nghe sai.
 
 <pre>
 優しい人<b>だと</b>思う  

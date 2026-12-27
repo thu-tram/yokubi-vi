@@ -22,7 +22,7 @@ Nó được làm bằng kim loại.
 
 Về mặt lịch sử, で xuất phát từ dạng rút gọn của trợ từ kép にて. Bạn vẫn có thể thấy にて trong văn viết cổ, trang trọng, hoặc trong các thông báo mang tính nghi thức.
 
-で cũng có thể hoạt động giống như dạng て của だ, tức là nối các danh từ lại với nhau giống như て nối động từ hoặc tính từ. Trong cách dùng này, nó mang ý nối câu.
+で cũng có thể hoạt động giống như dạng て của だ, tức là nó gắn vào danh từ theo cách て gắn vào động từ. Trong cách dùng này, nó có vai trò nối mệnh đề giống như dạng て của động từ và tính từ.
 
 <pre>
 中学生<b>で</b>一人暮らしはできない  
@@ -40,7 +40,7 @@ Ice cream is sold <b>at</b> the park.
 Kem được bán ở công viên.
 </pre>
 
-Cách dùng này cũng mở rộng sang trạng thái tồn tại / là gì đó, như đã thấy trong [lesson 1](./Lesson1.md).
+Cách dùng này cũng mở rộng sang câu “là / không phải là”, như đã thấy trong [lesson 1](./Lesson1.md).
 
 <pre>
 私は学生<b>では</b>ない  

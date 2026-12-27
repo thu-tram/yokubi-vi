@@ -23,7 +23,7 @@ Khi dùng động từ ở dạng sai khiến, người ra lệnh hoặc cho ph�
 
 Khi dùng に, cách hiểu thường nghiêng về nghĩa "cho phép" hơn là "bắt buộc". Ngược lại, khi dùng を, có thể hiểu theo cả hai hướng.
 
-Với động từ nội động từ, đối tượng có thể đi với を. Nhưng với động từ ngoại động từ, đối tượng chỉ có thể đi với に. Trong trường hợp này, đôi khi khá khó xác định câu mang nghĩa "cho phép" hay "bắt buộc".
+Với tự động từ, đối tượng có thể đi với を. Nhưng với tha động từ, đối tượng chỉ có thể đi với に. Trong trường hợp này, đôi khi khá khó xác định câu mang nghĩa "cho phép" hay "bắt buộc".
 
 <pre>
 子供<b>を</b>外で遊<b>ばせる</b>。
@@ -36,19 +36,19 @@ Tôi không cho / không bắt trẻ con uống rượu. (nghĩa đen: Không c�
 Dạng sai khiến cũng có thể kết hợp với dạng bị động (せる → せられる).
 
 <pre>
-書く to write
+書く viết
 書かせる bắt (ai đó) viết
 書かせられる bị bắt viết (bởi ai đó)
 </pre>
 
 Câu ở dạng sai khiến-bị động không mang nghĩa "được cho phép", mà chỉ mang nghĩa "bị ép buộc".
 
-Khi dùng với các động từ する, dạng sai khiến có thể biến một động từ する vốn thường dùng như nội động từ thành một động từ mang nghĩa ngoại động từ rõ ràng hơn (する → させる).
+Khi dùng với các động từ する, dạng sai khiến có thể biến một động từ する vốn thường dùng như tự động từ thành một động từ mang nghĩa tha động từ rõ ràng (する → させる).
 
 <pre>
 空気が乾燥<b>している</b>。
-Không khí đang khô. (nội động từ)
+Không khí đang khô. (tự động từ)
 
 果物を乾燥<b>させた</b>お菓子。
-Kẹo làm từ trái cây đã được sấy khô. (ngoại động từ)
+Kẹo làm từ trái cây đã được sấy khô. (tha động từ)
 </pre>

@@ -2,11 +2,11 @@
 
 Bây giờ chúng ta nói về sự lịch sự. Trong tiếng Nhật, mức độ lịch sự thể hiện thành một đặc điểm ngữ pháp rõ ràng. Điều này có nghĩa là khi bạn nói lịch sự, cách bạn xây dựng câu, chia động từ, và thậm chí lựa chọn từ vựng sẽ khác với khi bạn nói thân mật. Có nhiều mức độ lịch sự khác nhau, nhưng ở đây chúng ta chỉ đề cập đến mức cơ bản.
 
-Động từ lịch sự cơ bản được tạo bằng cách gắn trợ động từ ます vào thân động từ (thường gọi là “ます-stem”).  
+Động từ lịch sự cơ bản được tạo bằng cách gắn trợ động từ ます vào thân động từ (thường gọi là “thân ます”).  
 Với động từ ichidan, gắn ます vào phần động từ sau khi bỏ る.  
 Với động từ godan, đổi âm u ở cuối thành i, rồi gắn ます.
 
-| Casual     | Polite       |         |
+| Thân mật   | Lịch sự      |         |
 |------------|--------------|---------|
 | 食べ**る** | 食べ**ます** | To eat / ăn  |
 | 行**く**   | 行**きます** | To go / đi   |
@@ -21,7 +21,7 @@ Trong [lesson 9](./Lesson9.md), chúng ta đã nói rằng dạng quá khứ c�
 
 Dưới đây là bảng so sánh giữa dạng thường, dạng ます và dạng quá khứ của các loại động từ godan. Không cần ghi nhớ bảng này.
 
-| Casual     | Polite       | Past         |
+| Thân mật   | Lịch sự      | Quá khứ      |
 |------------|--------------|--------------|
 | 切**る**   | 切**ります** | 切**った**   |
 | 殺**す**   | 殺**します** | 殺**した**   |
@@ -46,7 +46,7 @@ Vì bản thân ます là một trợ động từ và kết thúc giống như
 
 Trong tiếng Nhật hiện đại, còn một cách khác để tạo dạng lịch sự – phủ định – quá khứ, đó là chỉ cần gắn です sau dạng phủ định quá khứ không lịch sự:
 
-| Casual       | Polite           |
+| Thân mật     | Lịch sự          |
 |--------------|------------------|
 | 死ななかった | 死ななかったです |
 | Did not die / đã không chết | Did not die / đã không chết |

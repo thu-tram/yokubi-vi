@@ -21,7 +21,7 @@ làm
 đã làm  
 しない		to not do  
 không làm  
-せよ or しろ	do!  
+せよ hoặc しろ	do!  
 làm đi!
 
 くる		to come  
@@ -34,7 +34,7 @@ không đến
 đến đây!
 </pre>
 
-Từ する, ta có thể giới thiệu một lớp động từ mới: động từ する. Trong tiếng Nhật, bạn có thể biến rất nhiều danh từ thành động từ chỉ bằng cách thêm する vào sau. Không phải danh từ nào cũng làm được, nhưng một lượng lớn từ vựng sẽ xuất hiện trong từ điển dưới dạng “する verb”. Điều này đặc biệt phổ biến với các từ gồm hai chữ Hán có nguồn gốc từ tiếng Trung.
+Từ する, ta có thể giới thiệu một lớp động từ mới: động từ する. Trong tiếng Nhật, bạn có thể biến rất nhiều danh từ thành động từ chỉ bằng cách thêm する vào sau. Không phải danh từ nào cũng làm được, nhưng một lượng lớn từ vựng sẽ xuất hiện trong từ điển dưới dạng “động từ する”. Điều này đặc biệt phổ biến với các từ gồm hai chữ Hán có nguồn gốc từ tiếng Trung.
 
 <pre>
 料理  
@@ -57,7 +57,7 @@ học tiếng Nhật
 
 日本語の勉強を<b>する</b>  
 to study Japanese (lit: "to do the study of Japanese")  
-làm việc học tiếng Nhật
+học tiếng Nhật (nghĩa đen: “làm việc học tiếng Nhật”)
 
 *日本語を勉強をする  
 (ungrammatical nonsense)  

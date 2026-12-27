@@ -4,9 +4,9 @@ Bây giờ chúng ta sẽ xem xét các câu phức tạp hơn thuộc dạng �
 
 Để hiểu được các câu dạng “A làm B”, trước hết chúng ta cần làm quen với “trợ từ” và khái niệm trật tự từ linh hoạt.
 
-Tiếng Nhật sử dụng “trợ từ” (助詞), có chức năng gần giống giới từ trong Tiếng Việt, để xác định mối quan hệ giữa các từ và các thành phần khác trong câu. Trợ từ trong tiếng Nhật đứng sau cụm từ hoặc từ mà chúng bổ nghĩa, chứ không đứng trước. Ta nói rằng trợ từ “gắn” vào từ nằm bên trái của nó. Ở bài trước, bạn đã thấy một thứ khá giống trợ từ: copula だ.
+Tiếng Nhật sử dụng “trợ từ” (助詞), có chức năng gần giống giới từ trong tiếng Việt, để xác định mối quan hệ giữa các từ và các thành phần khác trong câu. Trợ từ trong tiếng Nhật đứng sau cụm từ hoặc từ mà chúng bổ nghĩa, chứ không đứng trước. Ta nói rằng trợ từ “gắn” vào từ nằm bên trái của nó. Ở bài trước, bạn đã thấy một thứ khá giống trợ từ: copula だ.
 
-Trong Tiếng Việt, chúng ta dựa vào trật tự từ để biết vai trò của từng từ trong câu: chủ ngữ, động từ, tân ngữ.
+Trong tiếng Việt, chúng ta dựa vào trật tự từ để biết vai trò của từng từ trong câu: chủ ngữ, động từ, tân ngữ.
 
 Những vai trò này được gọi là “cách” (case). Mỗi vai trò tương ứng với một cách ngữ pháp khác nhau. Tiếng Nhật dùng trợ từ để biểu thị các cách này, vì vậy chúng thường được gọi là “trợ từ đánh dấu cách”. Khi nói một trợ từ “đánh dấu” một vai trò, nghĩa là từ mà nó gắn vào đang đảm nhận vai trò đó trong câu.
 
@@ -48,9 +48,9 @@ Cats eat fish.
 Mèo ăn cá.
 </pre>
 
-Tiếng Việt dùng mạo từ và các kiểu cấu trúc câu đặc biệt để thể hiện sự nhấn mạnh này, nhưng tiếng Nhật phải dựa vào trợ từ, vì trật tự từ không quyết định vai trò ngữ pháp.
+Tiếng Anh dùng mạo từ và các kiểu cấu trúc câu đặc biệt để thể hiện sự nhấn mạnh này, nhưng tiếng Nhật phải dựa vào trợ từ, vì trật tự từ không quyết định vai trò ngữ pháp.
 
-Một điểm khác là chủ đề được đánh dấu bằng は thường được hiểu là thứ đã được nhắc đến trước đó trong hội thoại (tương tự sự khác nhau giữa “the” và “a” trong Tiếng Việt), hoặc là một phát biểu mang tính khái quát, ai cũng biết.
+Một điểm khác là chủ đề được đánh dấu bằng は thường được hiểu là thứ đã được nhắc đến trước đó trong hội thoại (tương tự sự khác nhau giữa “the” và “a” trong tiếng Anh), hoặc là một phát biểu mang tính khái quát, ai cũng biết.
 
 Ví dụ, tất cả các bản dịch dưới đây đều có thể đúng. Ngữ cảnh sẽ cho biết cách hiểu nào phù hợp nhất.
 

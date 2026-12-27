@@ -2,7 +2,7 @@
 
 Một trợ từ dùng để hỏi khác tương tự か là の. Những câu hỏi dùng の mang sắc thái khác với câu hỏi dùng か. Phần sắc thái này sẽ được giải thích sau, trước hết hãy tập trung vào cấu trúc.
 
-Để đặt câu hỏi với の ở dạng thân mật, bạn chỉ cần thêm の vào cuối động từ và tính từ い, và thêm なの sau danh từ hoặc な-adjective (không dùng だ). Dấu hỏi có thể có hoặc không.
+Để đặt câu hỏi với の ở dạng thân mật, bạn chỉ cần thêm の vào cuối động từ và tính từ い, và thêm なの sau danh từ hoặc tính từ な (không dùng だ). Dấu hỏi có thể có hoặc không.
 
 |                 |                  |
 |-----------------|------------------|
@@ -32,7 +32,7 @@ Một trợ từ dùng để hỏi khác tương tự か là の. Những câu 
 
 Ở dạng lịch sự, chỉ cần thêm ですか sau の, kể cả với câu có động từ. Trong hội thoại, のですか thường được nói trại thành んですか.
 
-| Casual         | Polite               |
+| Thân mật       | Lịch sự              |
 |----------------|----------------------|
 | 学生なの？     | 学生なんですか？     |
 | 普通なの？     | 普通なんですか？     |

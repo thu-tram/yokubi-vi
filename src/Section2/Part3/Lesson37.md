@@ -46,7 +46,7 @@ Kiểu nói này phổ biến đến mức trong nhiều tình huống, người
 
 けど cũng có thể xuất hiện dưới dạng けれど và けれども. Chúng **gần như** giống nhau, nhưng dạng càng dài thì càng mang cảm giác trang trọng.
 
-しかし là một thán từ/liên từ mang tính trang trọng. Người học tiếng Nhật (đặc biệt là người nói Tiếng Việt) hay dùng quá nhiều từ này vì nó giống cách dùng “however/but” ở đầu câu trong Tiếng Việt, nhưng trong tiếng Nhật thì nó không phổ biến đến vậy.
+しかし là một thán từ/liên từ mang tính trang trọng. Người nói tiếng Anh hay lạm dụng từ này vì nó giống cách dùng “but” ở đầu câu trong tiếng Anh (người Việt cũng dễ mắc lỗi tương tự với “nhưng”), nhưng trong tiếng Nhật thì nó không phổ biến đến vậy.
 
 <pre>
 <b>しかし</b>、知らなかった。

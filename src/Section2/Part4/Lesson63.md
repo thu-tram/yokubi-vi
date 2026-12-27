@@ -30,7 +30,7 @@ Nó cũng có thể dùng để liệt kê các khả năng hoặc ví dụ, tư
 Nếu là trong giấc mơ thì tôi có thể mang ra những thứ như trà hay bánh kẹo.
 </pre>
 
-こそ là trợ từ nhấn mạnh, gần giống như việc nhấn trọng âm trong Tiếng Việt. Nói cách khác, nó nhấn mạnh trực tiếp vào từ mà nó đi kèm. Thường nó “đè lên” các trợ từ khác như が, は, を, v.v.
+こそ là trợ từ nhấn mạnh, gần giống như việc nhấn giọng vào một từ trong tiếng Anh. Nói cách khác, nó nhấn mạnh trực tiếp vào từ mà nó đi kèm. Thường nó “đè lên” các trợ từ khác như が, は, を, v.v.
 
 <pre>
 こういう時<b>こそ</b>冷静にならないと
@@ -41,7 +41,7 @@ Chính vào những lúc như thế này tôi mới phải giữ bình tĩnh.
 
 <pre>
 私<b>さえ</b>いなければ、こんなことにはならなかった。
-Nếu <b>chỉ</b> tôi không có mặt ở đó, thì đã không thành ra thế này.
+<b>Chỉ cần</b> tôi không có mặt ở đó, thì đã không thành ra thế này.
 
 これ<b>さえ</b>あればなんとかなるだろう。
 <b>Chỉ cần</b> có cái này là chắc cũng xoay xở được.

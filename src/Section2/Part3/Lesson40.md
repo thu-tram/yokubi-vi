@@ -1,6 +1,6 @@
 # So sánh với より và の方が
 
-より được dùng để so sánh trực tiếp hai đối tượng, tương tự “than” trong câu “Tôi thông minh hơn bạn.” Khi dùng より, tiếng Nhật không cần thêm từ mang nghĩa “hơn” như trong Tiếng Việt (“more” hay “-er”). Đôi khi より còn đi kèm với も để nhấn mạnh.
+より được dùng để so sánh trực tiếp hai đối tượng, tương tự “hơn” trong câu “Tôi thông minh hơn bạn.” Khi dùng より, tiếng Nhật không cần thêm từ nào khác mang nghĩa “hơn”, không như tiếng Anh vốn phải dùng cả “more” hoặc “-er”. Đôi khi より còn đi kèm với も để nhấn mạnh.
 
 <pre>
 彼は誰<b>より</b>も強いよ

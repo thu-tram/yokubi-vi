@@ -20,7 +20,7 @@ Boy (metaphorically, male child)
 Cậu bé (nghĩa đen: đứa trẻ nam)
 </pre>
 
-Nếu bạn cảm thấy rối, cách đơn giản nhất để ghi nhớ の là: nó giống như “of” trong Tiếng Việt, nhưng áp dụng theo chiều ngược lại.
+Nếu bạn cảm thấy rối, cách đơn giản nhất để ghi nhớ の là: nó giống như “của” trong tiếng Việt, nhưng áp dụng theo chiều ngược lại.
 
 <pre>
 夜<b>の</b>人  
@@ -28,7 +28,7 @@ Person of the night
 Người của màn đêm / người hoạt động về đêm
 </pre>
 
-Đôi khi “of” vẫn gây khó hiểu, lúc này bạn nên quay lại với ý tưởng về “thuộc tính”.
+Đôi khi “của” vẫn gây khó hiểu, lúc này bạn nên quay lại với ý tưởng về “thuộc tính”.
 
 <pre>
 夜<b>の</b>海  

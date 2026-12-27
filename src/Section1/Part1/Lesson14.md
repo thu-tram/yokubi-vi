@@ -7,7 +7,7 @@ Phần "I'm late" (tôi đến muộn) trong câu "I'm sorry I'm late" (xin lỗ
 Những câu ghép như "I'm late because the traffic was bad" (tôi đến muộn vì giao thông tệ) chứa nhiều mệnh đề.
 </div>
 
-Mệnh đề quan hệ là những phát biểu được lồng vào bên trong một phát biểu khác. Nếu ta có cấu trúc "A là B", mệnh đề quan hệ cho phép mở rộng thành kiểu "A là (B mà là C)", rồi tiếp tục thành "A là (B mà là (C mà làm D))". Trong Tiếng Việt, dạng này có thể trông khá rối, nhưng trong tiếng Nhật thì rất phổ biến.
+Mệnh đề quan hệ là những phát biểu được lồng vào bên trong một phát biểu khác. Nếu ta có cấu trúc "A là B", mệnh đề quan hệ cho phép mở rộng thành kiểu "A là (B mà là C)", rồi tiếp tục thành "A là (B mà là (C mà làm D))". Trong tiếng Việt, dạng này có thể trông khá rối, nhưng trong tiếng Nhật thì rất phổ biến.
 
 Trong bài này, chúng ta sẽ tập trung vào mệnh đề quan hệ bổ nghĩa cho danh từ. Đây là những phần như "I used to live in" trong câu "That is the house <ins>I used to live in</ins>" (Đó là ngôi nhà mà tôi từng sống).
 
@@ -16,7 +16,7 @@ Trong bài này, chúng ta sẽ tập trung vào mệnh đề quan hệ bổ ngh
 <pre>
 食べる人  
 Person that eats  
-Người ăn (người đang ăn)
+Người ăn
 
 私にくれる人  
 People that give to me  
@@ -32,7 +32,7 @@ Dạng thường của だ không thể dùng để tạo mệnh đề quan hệ
 
 好き<b>だった</b>食べ物  
 Food that I liked  
-Món ăn mà tôi thích
+Món ăn mà tôi từng thích
 </pre>
 
 Trong một số trường hợp hiếm hoi, quy tắc này có thể bị phá vỡ, nhưng về cơ bản đây là một quy tắc thật. Đừng tạo mệnh đề quan hệ kết thúc bằng だ.
@@ -42,7 +42,7 @@ Trong các mệnh đề quan hệ ngắn, trợ từ の có thể được dùn
 <pre>
 君<b>の</b>来た場所  
 The place where you came (from)  
-Nơi bạn đã đến
+Nơi mà bạn đã từ đó đến
 
 私<b>の</b>食べたラーメン  
 The ramen I ate  

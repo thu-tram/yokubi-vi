@@ -2,7 +2,7 @@
 
 Chúng ta đã gặp なる trong một số ví dụ ở các bài trước. Bây giờ hãy xem kỹ hơn cách nó hoạt động.
 
-なる là một động từ mang nghĩa "trở thành" hoặc "kết cục là". Ngoài nghĩa đơn thuần là "trở thành", nó còn dùng để diễn tả nhiều trạng thái gián tiếp, như một nhóm cuối cùng trở thành một tập thể nào đó, hoặc một tin đồn hóa ra là sự thật.
+なる là một động từ mang nghĩa "trở thành" hoặc "kết cục là". Ngoài nghĩa đơn thuần là "trở thành", nó còn dùng để diễn tả nhiều trạng thái gián tiếp, như một đội rốt cuộc chính là các thành viên của nó, hoặc một tin đồn hóa ra là sự thật.
 
 <pre>
 海賊王<b>に</b>俺は<b>なる</b>！

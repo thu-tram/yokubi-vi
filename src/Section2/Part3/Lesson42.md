@@ -32,7 +32,7 @@ Anh ấy đang chạy<b> để</b> xác nhận điều đó.
 
 Trong nhiều trường hợp, ために và ように có thể thay thế cho nhau với nghĩa “vì mục đích”, nhưng không phải lúc nào cũng vậy.
 
-ために cũng có thể mang nghĩa “vì lợi ích của / vì …” hơn là “vì mục đích”. Sắc thái Tiếng Việt khác nhau, nhưng trong tiếng Nhật thì ranh giới không phải lúc nào cũng rõ ràng. Ngoài ra, に đôi khi có thể được lược bỏ.
+ために cũng có thể mang nghĩa “vì lợi ích của / vì …” hơn là “vì mục đích”. Trong tiếng Việt, hai sắc thái này khác nhau, nhưng trong tiếng Nhật thì ranh giới không phải lúc nào cũng rõ ràng. Ngoài ra, に đôi khi có thể được lược bỏ.
 
 <pre>
 あなたの<b>ため</b>なら、なんでもするよ。

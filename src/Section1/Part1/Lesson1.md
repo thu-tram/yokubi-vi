@@ -1,10 +1,10 @@
-# Trạng thái tồn tại với だ và です
+# Câu “A là B” với だ và です
 
-Chúng ta bắt đầu với dạng câu “A là B”. Trong tiếng Nhật có hai từ cơ bản mang nghĩa “là”. Thuật ngữ ngữ pháp cho loại từ này là *copula* (từ nối). Chúng được gọi riêng vì chúng giống động từ nhưng có vai trò đặc biệt.
+Chúng ta bắt đầu với dạng câu “A là B”. Trong tiếng Nhật có hai từ cơ bản mang nghĩa “là”. Thuật ngữ ngữ pháp cho loại từ này là *copula* (hệ từ). Chúng được gọi riêng vì chúng giống động từ nhưng có vai trò đặc biệt.
 
 Hai copula trong tiếng Nhật là だ và です. Trong đó, です mang sắc thái lịch sự hơn だ. Mặc dù cả hai đều là copula, cách dùng của chúng khá linh hoạt và đôi khi có thể bỏ hoàn toàn mà câu vẫn mang nghĩa “A là B”. Đặc biệt, trong hội thoại hiện đại, だ thường bị lược bỏ ở cuối câu.
 
-Khác với Tiếng Việt, từ chỉ trạng thái tồn tại trong tiếng Nhật đứng **sau** từ mà nó bổ nghĩa, chứ không đứng trước. Quy tắc này cũng áp dụng cho đa số các từ bổ nghĩa khác trong tiếng Nhật: chúng bổ nghĩa cho từ nằm bên **trái** của mình.
+Khác với tiếng Việt, từ mang nghĩa “là” trong tiếng Nhật đứng **sau** từ dùng để miêu tả, chứ không đứng trước. Quy tắc này cũng áp dụng cho đa số các từ bổ nghĩa khác trong tiếng Nhật: chúng bổ nghĩa cho từ nằm bên **trái** của mình.
 
 Ví dụ:
 
@@ -18,9 +18,9 @@ Là con mèo. / Đây là con mèo.
 
 Sự khác nhau giữa だ và です chủ yếu nằm ở mức độ lịch sự và trang trọng. Tuy nhiên, cần lưu ý rằng dù です là dạng lịch sự của だ, hai từ này không phải lúc nào cũng thay thế cho nhau được. Chúng có nhiều cách dùng khác nhau, và bạn sẽ dần học được trong các bài sau.
 
-Sau này bạn cũng sẽ gặp trường hợp です được dùng ở những nơi mà Tiếng Việt không dùng “is”. Lý do là vì đôi khi です chỉ đóng vai trò như một từ đệm, không mang thêm ý nghĩa cụ thể.
+Sau này bạn cũng sẽ gặp trường hợp です được dùng ở những nơi mà tiếng Việt không dùng “là”. Lý do là vì đôi khi です chỉ đóng vai trò như một từ đệm, không mang thêm ý nghĩa cụ thể.
 
-Để diễn đạt “không phải là”, ta đổi だ thành ではない và です thành ではありません. Trong lời nói, では thường được rút gọn thành じゃ, vì vậy じゃない và じゃありません xuất hiện phổ biến hơn. Ý nghĩa của chúng giống nhau. Ngoài ra còn có cách nói khác là thêm です vào sau ではない hoặc じゃない, vẫn giữ nguyên nghĩa lịch sự.
+Để diễn đạt “không phải là”, ta đổi だ thành ではない và です thành ではありません. Trong lời nói, では thường được rút gọn thành じゃ, vì vậy じゃない và じゃありません xuất hiện phổ biến hơn. Chúng ta sẽ tìm hiểu では này ở một bài sau. Ngoài ではありません, còn có cách nói khác là chỉ cần thêm です vào sau ではない hoặc じゃない, ý nghĩa vẫn như nhau.
 
 Ví dụ:
 
@@ -49,7 +49,7 @@ Là tôi đó! / Là tôi mà! (thân mật)
 
 Dạng từ điển thường được gọi là thì hiện tại hoặc thì không-quá-khứ. Điều quan trọng là dạng này được dùng trong rất nhiều tình huống. Tên gọi chỉ mang tính quy ước, không nên coi đó là luật cứng nhắc. Hướng dẫn này sẽ dùng các tên gọi đó xen kẽ nhau.
 
-Nhìn chung, dạng thường và dạng quá khứ thường tương ứng với thì hiện tại và quá khứ trong Tiếng Việt, nhưng cách dùng không hoàn toàn giống nhau. Tiếng Nhật và Tiếng Việt sử dụng thì theo những cách khá khác biệt.
+Nhìn chung, dạng thường và dạng quá khứ thường tương ứng với thì hiện tại và quá khứ trong tiếng Anh, nhưng cách dùng không hoàn toàn giống nhau. Tiếng Việt thì không chia thì, mà dùng các từ như “đã”, “đang”, “sẽ”, nên đừng cố ghép một-một giữa hai ngôn ngữ.
 
 Trong tiếng Nhật, khi nói về những việc sẽ xảy ra trong tương lai, người ta thường dùng dạng thường. Đây là lý do xuất hiện tên gọi “không-quá-khứ”.
 
